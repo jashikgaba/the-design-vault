@@ -1,7 +1,7 @@
 # The Design Vault
 
-Static website for The Design Vault. The site is deployed to GitHub Pages from
-the `main` branch using the workflow in `.github/workflows/pages.yml`.
+Static website for The Design Vault, ready to deploy to a static hosting
+provider.
 
 ## Local preview
 
