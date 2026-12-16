@@ -1,7 +1,7 @@
 /* ===== EDIT YOUR CONTENT HERE ===== */
 var EMAIL="deepmalagaba@gmail.com";
 var SERVICES=[
-["◈","Logo Design & Brand Identity",["Business logos","Startup logos","Brand identity concepts","Colour palettes"],"#2f5bff,#6d4bff"],
+["◈","Logo Design & Brand Identity",["Business logos","Startup logos","Brand identity concepts","Colour palettes"],"#2f5bff,#6d4bff"],<img src="myphoto.png" alt="My Picture" width="300">
 ["▭","Visiting Card Design",["Professional business cards","Modern visiting cards","Digital business cards"],"#6d4bff,#a855f7"],
 ["▤","Poster & Flyer Design",["Promotional posters","Sale advertisements","Event posters","Business flyers"],"#a855f7,#e056c1"],
 ["◍","Social Media Design",["Instagram posts","Instagram stories","Facebook posts","Promotional creatives"],"#2f8bff,#2f5bff"],
