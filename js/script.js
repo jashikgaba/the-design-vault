@@ -1,7 +1,8 @@
+
 /* ===== EDIT YOUR CONTENT HERE ===== */
 var EMAIL="deepmalagaba@gmail.com";
 var SERVICES=[
-["◈","Logo Design & Brand Identity",["Business logos","Startup logos","Brand identity concepts","Colour palettes"],"#2f5bff,#6d4bff""#2f5bff,#6d4bff","Subhash Textiles.png"],
+["◈","Logo Design & Brand Identity",["Business logos","Startup logos","Brand identity concepts","Colour palettes"],"#2f5bff,#6d4bff"],
 ["▭","Visiting Card Design",["Professional business cards","Modern visiting cards","Digital business cards"],"#6d4bff,#a855f7"],
 ["▤","Poster & Flyer Design",["Promotional posters","Sale advertisements","Event posters","Business flyers"],"#a855f7,#e056c1"],
 ["◍","Social Media Design",["Instagram posts","Instagram stories","Facebook posts","Promotional creatives"],"#2f8bff,#2f5bff"],
@@ -31,7 +32,7 @@ var FAQ=[["What design services do you provide?","Logo and brand identity, visit
 var $=function(s,r){return(r||document).querySelector(s)};
 var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
 $("#yr").textContent=new Date().getFullYear();
-$("#sv").innerHTML=SERVICES.map(function(s){return '<article class="card sv rv"><div class="pv" style="background:linear-gradient(135deg,'+s[3]+')" aria-hidden="true">'+(s[4]?'<img src="'+esc(s[4])+'" alt="'+esc(s[1])+'" style="width:100%;height:100%;object-fit:cover">':s[0])+'</div><div class="bd"><h3>'+esc(s[1])+'</h3><ul>'+s[2].map(function(x){return"<li>"+esc(x)+"</li>"}).join("")+'</ul></div></article>'}).join("");
+$("#sv").innerHTML=SERVICES.map(function(s){return '<article class="card sv rv"><div class="pv" style="background:linear-gradient(135deg,'+s[3]+')" aria-hidden="true">'+s[0]+'</div><div class="bd"><h3>'+esc(s[1])+'</h3><ul>'+s[2].map(function(x){return"<li>"+esc(x)+"</li>"}).join("")+'</ul></div></article>'}).join("");
 $("#wy").innerHTML=WHY.map(function(w){return '<div class="card why rv"><div class="ic">'+w[0]+'</div><h3>'+esc(w[1])+'</h3><p>'+esc(w[2])+'</p></div>'}).join("");
 $("#stp").innerHTML=STEPS.map(function(s){return '<div class="card st rv"><b>'+s[0]+'</b><h3>'+esc(s[1])+'</h3><p>'+esc(s[2])+'</p></div>'}).join("");
 $("#fq").innerHTML=FAQ.map(function(f){return '<details><summary>'+esc(f[0])+'</summary><p>'+esc(f[1])+'</p></details>'}).join("");
